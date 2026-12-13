@@ -4,16 +4,16 @@ ML_IN_LITERS = 1000
 print("Привет, это твой фитнес трекер!")
 
 print("Пожалуйста введи свое Имя")
-user_name = str(input())
+user_name = (input())
 
-print("Отлично, теперь укажи свой возраст")
+print("Отлично, теперь укажи сколько тебе полных лет")
 user_age = int(input())
 
 print("Какой у тебя вес в кг")
-user_weight = float(input())
+user_weight = float(input().replace(',', '.'))
 
 print("Отлично, а теперь укажи свой рост в метрах через точку (пример 1.75)")
-user_height = float(input())
+user_height = float(input().replace(',', '.'))
 
 bmi = user_weight / (user_height ** 2)  # расчет индекса массы тела
 
